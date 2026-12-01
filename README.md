@@ -6,18 +6,18 @@ A curated collection of cybersecurity tools, websites, GitHub repositories, docu
 
 | Category | File | Focus |
 |---|---|---|
-| Cryptography | [cryptography](cryptography/cryptography.md) | Encryption, hashing, encoding, RSA |
-| OSINT | [osint](osint/osint.md) | Open-source intelligence |
-| Web Security | [web security](web-security/web-security.md) | Web application security |
-| Network Security | [network security](network-security/network-security.md) | Networking, traffic, scanning |
-| Linux Privilege Escalation | [Linux privesc](linux-privilege-escalation/linux-privilege-escalation.md) | Linux security enumeration references |
-| Reconnaissance | [recon](reconnaissance/reconnaissance.md) | Asset discovery, CVEs, threat intel |
-| Email & Password Security | [email/password](password-security/email-password-security.md) | Breaches, reputation, auth, passwords |
-| Malware Analysis | [malware](malware-analysis/malware-analysis.md) | Malware research and detection |
-| Digital Forensics | [forensics](digital-forensics/digital-forensics.md) | Forensic investigation and memory analysis |
-| Cloud Security | [cloud](cloud-security/cloud-security.md) | AWS, Azure, GCP and cloud posture |
-| AI Security | [AI security](ai-security/ai-security.md) | LLM security and AI red teaming |
-| Learning Platforms | [learning](learning-platforms/learning-platforms.md) | Guided courses and practice labs |
+| Cryptography | [cryptography](cryptography.md) | Encryption, hashing, encoding, RSA |
+| OSINT | [osint](osint.md) | Open-source intelligence |
+| Web Security | [web security](web-security.md) | Web application security |
+| Network Security | [network security](network-security.md) | Networking, traffic, scanning |
+| Linux Privilege Escalation | [Linux privesc](linux-privilege-escalation.md) | Linux security enumeration references |
+| Reconnaissance | [recon](reconnaissance.md) | Asset discovery, CVEs, threat intel |
+| Email & Password Security | [email/password](email-password-security.md) | Breaches, reputation, auth, passwords |
+| Malware Analysis | [malware](malware-analysis.md) | Malware research and detection |
+| Digital Forensics | [forensics](digital-forensics.md) | Forensic investigation and memory analysis |
+| Cloud Security | [cloud](cloud-security.md) | AWS, Azure, GCP and cloud posture |
+| AI Security | [AI security](ai-security.md) | LLM security and AI red teaming |
+| Learning Platforms | [learning](learning-platforms.md) | Guided courses and practice labs |
 
 ## Goals
 - Organize resources by topic; keep links and descriptions easy to scan.
